@@ -1,0 +1,69 @@
+# Dependencies and package-manager caches
+/node_modules/
+/.npm/
+/.yarn/
+/.pnpm-store/
+
+# Angular build output and caches
+/.angular/
+/dist/
+/out-tsc/
+/coverage/
+/.cache/
+
+# Local environment configuration (safe examples remain trackable)
+.env
+.env.*
+!.env.example
+!.env.*.example
+/src/environments/environment.local.ts
+/src/environments/environment.*.local.ts
+/src/assets/config.local.json
+/public/config.local.json
+*.local.json
+/proxy.conf.local.json
+
+# Credentials, secrets, signing material, and private certificates
+/.secrets/
+/secrets/
+/.credentials/
+/credentials/
+credentials*.json
+service-account*.json
+firebase-adminsdk*.json
+google-services.json
+GoogleService-Info.plist
+.npmrc
+.yarnrc.yml
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.crt
+*.cer
+*.der
+*.mobileprovision
+
+# Logs and local runtime files
+*.log
+*.pid
+*.seed
+*.tmp
+*.bak
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor and operating-system files
+/.idea/
+/.vscode/
+*.code-workspace
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
